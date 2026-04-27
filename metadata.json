@@ -1,0 +1,9 @@
+{
+  "name": "Arcade Chess: Bureaucracy Breaker",
+  "description": "A high-stakes, chaotic chess variant with random powerups, moving obstacles, and real-time p2p multiplayer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "p2p_multiplayer",
+    "chess_engine"
+  ]
+}

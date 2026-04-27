@@ -1,0 +1,26 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=JetBrains+Mono:wght@400;700&display=swap');
+
+@theme {
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+body {
+  @apply bg-[#050505] text-[#F0F0F0] overflow-hidden;
+}
+
+.arcade-grid {
+  background-image: linear-gradient(rgba(100, 100, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(100, 100, 255, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+.board-square {
+  @apply transition-all duration-200;
+}
+
+.piece-layer {
+  @apply pointer-events-none;
+}
+
